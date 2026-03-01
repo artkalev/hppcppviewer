@@ -1,0 +1,7 @@
+out
+node_modules
+.vscode-test
+.DS_Store
+*.vsix
+coverage
+.nyc_output
